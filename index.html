@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102b46">
+  <meta name="description" content="کافی‌نت عاج؛ خدمات اینترنتی و اداری، چاپ و کپی، اسکن، سیمی کردن کتاب و جزوه، افتتاح حساب و خدمات اداری در شهریار.">
+  <title>کافی‌نت عاج | خدمات اینترنتی و اداری</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap');
+    :root{--navy:#102b46;--blue:#1769aa;--cyan:#2ab6c7;--ink:#172b3d;--muted:#64748b;--bg:#f4f8fc;--white:#fff;--line:#e5edf4}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Vazirmatn",Tahoma,sans-serif;line-height:1.9}
+    a{text-decoration:none;color:inherit}.wrap{width:min(1120px,92%);margin:auto}
+    header{background:rgba(255,255,255,.94);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10;backdrop-filter:blur(12px)}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px;font-weight:900;color:var(--navy);font-size:1.2rem}
+    .logo{width:43px;height:43px;border-radius:14px;background:linear-gradient(135deg,var(--blue),var(--cyan));display:grid;place-items:center;color:white;font-weight:900;font-size:1.35rem;box-shadow:0 8px 20px #1769aa35}
+    .links{display:flex;gap:26px;color:#526477;font-size:.92rem}.links a:hover{color:var(--blue)}
+    .call{background:var(--navy);color:#fff;padding:10px 18px;border-radius:12px;font-weight:700;font-size:.9rem}
+    .hero{padding:76px 0 68px;background:radial-gradient(circle at 10% 15%,#d8f5f6 0,transparent 28%),linear-gradient(125deg,#f7fbff,#eaf3fb)}
+    .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:42px;align-items:center}
+    .eyebrow{display:inline-flex;align-items:center;gap:8px;background:#e1f5f6;color:#087d8b;padding:6px 13px;border-radius:999px;font-size:.82rem;font-weight:700}
+    h1{font-size:clamp(2.2rem,5vw,3.8rem);line-height:1.35;color:var(--navy);margin:18px 0 12px;font-weight:900}
+    h1 span{color:var(--blue)}.lead{color:#526477;font-size:1.08rem;max-width:590px;margin:0 0 28px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 21px;border-radius:13px;font-weight:800}
+    .btn-primary{background:linear-gradient(120deg,var(--blue),#168bb4);color:white;box-shadow:0 10px 22px #1769aa30}.btn-light{background:white;color:var(--navy);border:1px solid var(--line)}
+    .hero-card{background:linear-gradient(145deg,#102b46,#174f76);color:white;padding:30px;border-radius:28px;min-height:300px;position:relative;overflow:hidden;box-shadow:0 22px 55px #102b4625}
+    .hero-card:before,.hero-card:after{content:"";position:absolute;border:1px solid #ffffff20;border-radius:50%;width:250px;height:250px;left:-70px;top:-90px}.hero-card:after{width:180px;height:180px;left:65px;top:150px}
+    .big-mark{font-size:5rem;font-weight:900;line-height:1;color:#9cebf0;position:relative;z-index:1}.hero-card h2{font-size:1.45rem;margin:18px 0 6px;position:relative;z-index:1}.hero-card p{color:#d1e6f0;margin:0;position:relative;z-index:1}
+    .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:25px;position:relative;z-index:1}.stat{background:#ffffff12;border:1px solid #ffffff20;border-radius:14px;padding:10px;text-align:center}.stat b{display:block;font-size:1.1rem}.stat small{color:#c5dce9}
+    section{padding:68px 0}.section-head{text-align:center;margin-bottom:34px}.section-head small{color:var(--blue);font-weight:800}.section-head h2{font-size:2rem;color:var(--navy);margin:5px 0}.section-head p{color:var(--muted);margin:0}
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.service{background:white;border:1px solid var(--line);border-radius:19px;padding:22px;transition:.2s}.service:hover{transform:translateY(-4px);box-shadow:0 15px 30px #102b4610;border-color:#c6e2f4}
+    .service-icon{width:48px;height:48px;border-radius:15px;background:#eaf5fc;display:grid;place-items:center;font-size:1.45rem;margin-bottom:13px}.service h3{margin:0 0 5px;color:var(--navy);font-size:1.05rem}.service p{margin:0;color:var(--muted);font-size:.9rem}
+    .about{background:white}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}.about-panel{background:linear-gradient(145deg,#eaf7fb,#f4f8fc);border-radius:24px;padding:30px}.about-panel h3{color:var(--navy);font-size:1.5rem;margin-top:0}.checks{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}.check{background:white;border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:.9rem;font-weight:600}.check span{color:#0b9b89;margin-left:6px}
+    .contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:20px}.contact-card{background:white;border:1px solid var(--line);border-radius:20px;padding:25px}.contact-card h3{color:var(--navy);margin-top:0}.info{display:flex;gap:13px;align-items:flex-start;margin:18px 0}.info-icon{width:40px;height:40px;flex:0 0 40px;border-radius:12px;background:#eaf5fc;display:grid;place-items:center}.info b{display:block}.info span{color:var(--muted);font-size:.9rem}
+    .map-placeholder{min-height:235px;border-radius:16px;background:linear-gradient(135deg,#e5f2f8,#d5edf0);display:grid;place-items:center;text-align:center;padding:22px;color:var(--navy)}.map-placeholder strong{font-size:1.1rem}.map-placeholder p{margin:5px 0 14px;color:#587184}
+    footer{background:#102b46;color:#d4e2ed;padding:25px 0;text-align:center;font-size:.88rem}footer b{color:white}
+    @media(max-width:800px){.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.hero{padding:48px 0}.hero-card{min-height:260px}.services{grid-template-columns:repeat(2,1fr)}.links{display:none}}
+    @media(max-width:520px){.services{grid-template-columns:1fr}.stats{gap:7px}.stat{padding:8px 4px}.stat small{font-size:.7rem}.nav{height:66px}.call{padding:8px 12px}.checks{grid-template-columns:1fr 1fr}section{padding:52px 0}}
+  </style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#"><span class="logo">ع</span><span>کافی‌نت عاج</span></a>
+  <nav class="links"><a href="#services">خدمات ما</a><a href="#about">درباره ما</a><a href="#contact">تماس با ما</a></nav>
+  <a class="call" href="tel:02165224690">تماس با ما</a>
+</div></header>
+<main>
+  <section class="hero"><div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">خدمات اینترنتی و اداری در شهریار</span>
+      <h1>کارهای اداری و اینترنتی‌ات را <span>با خیال راحت</span> بسپار به ما</h1>
+      <p class="lead">در کافی‌نت عاج، خدمات چاپ و کپی، اسکن، امور اداری و اینترنتی را با دقت و کیفیت مناسب انجام می‌دهیم.</p>
+      <div class="actions"><a class="btn btn-primary" href="tel:02165224690">تماس: ۰۲۱۶۵۲۲۴۶۹۰</a><a class="btn btn-light" href="#services">مشاهده خدمات</a></div>
+    </div>
+    <div class="hero-card"><div class="big-mark">ع</div><h2>کافی‌نت عاج</h2><p>همراه مطمئن شما در خدمات اینترنتی و اداری</p>
+      <div class="stats"><div class="stat"><b>چاپ و کپی</b><small>خدمات چاپ</small></div><div class="stat"><b>اسکن</b><small>اسناد و مدارک</small></div><div class="stat"><b>امور اداری</b><small>ثبت و پیگیری</small></div></div>
+    </div>
+  </div></section>
+  <section id="services"><div class="wrap">
+    <div class="section-head"><small>خدمات کافی‌نت عاج</small><h2>چه کاری برات انجام بدیم؟</h2><p>مجموعه‌ای از خدمات کاربردی در یک مکان</p></div>
+    <div class="services">
+      <article class="service"><div class="service-icon">🖨️</div><h3>چاپ و کپی</h3><p>چاپ و تکثیر مدارک و اسناد با چاپگر رنگی و سیاه‌وسفید.</p></article>
+      <article class="service"><div class="service-icon">📄</div><h3>اسکن مدارک</h3><p>اسکن اسناد و مدارک با کیفیت مناسب.</p></article>
+      <article class="service"><div class="service-icon">📚</div><h3>سیمی کردن کتاب و جزوه</h3><p>سیمی کردن کتاب‌های درسی، جزوه و دفتر.</p></article>
+      <article class="service"><div class="service-icon">🚘</div><h3>نوبت‌دهی تعویض پلاک</h3><p>ثبت درخواست و دریافت نوبت تعویض پلاک خودرو و موتورسیکلت.</p></article>
+      <article class="service"><div class="service-icon">🛡️</div><h3>صدور بیمه‌نامه</h3><p>صدور بیمه‌نامه موتور و خودرو.</p></article>
+      <article class="service"><div class="service-icon">🏦</div><h3>افتتاح حساب</h3><p>انجام مراحل و ثبت درخواست افتتاح حساب.</p></article>
+      <article class="service"><div class="service-icon">💍</div><h3>ثبت‌نام وام ازدواج</h3><p>راهنمایی و ثبت درخواست وام ازدواج.</p></article>
+      <article class="service"><div class="service-icon">🧾</div><h3>قبوض و فیش حقوقی</h3><p>دریافت و چاپ قبوض، فیش حقوقی و ابلاغیه.</p></article>
+      <article class="service"><div class="service-icon">📱</div><h3>خدمات اپل آیدی</h3><p>ارائه خدمات مربوط به اپل آیدی.</p></article>
+    </div>
+  </div></section>
+  <section class="about" id="about"><div class="wrap about-grid">
+    <div><div class="section-head" style="text-align:right;margin-bottom:12px"><small>درباره کافی‌نت عاج</small><h2>کار شما، با دقت ما</h2></div>
+      <p style="color:#64748b">کافی‌نت عاج در شهریار آماده ارائه خدمات اینترنتی و اداری به شماست. تلاش ما این است که کارهای روزمره و اداری شما را ساده‌تر و سریع‌تر انجام دهیم.</p>
+      <a class="btn btn-primary" href="tel:02165224690">برای هماهنگی تماس بگیرید</a>
+    </div>
+    <div class="about-panel"><h3>چرا کافی‌نت عاج؟</h3><div class="checks"><div class="check"><span>✓</span>پاسخ‌گویی و پیگیری</div><div class="check"><span>✓</span>خدمات متنوع</div><div class="check"><span>✓</span>دقت در انجام کار</div><div class="check"><span>✓</span>دسترسی آسان</div></div></div>
+  </div></section>
+  <section id="contact"><div class="wrap">
+    <div class="section-head"><small>راه‌های ارتباطی</small><h2>به کافی‌نت عاج سر بزنید</h2><p>برای اطلاع از جزئیات خدمات با ما تماس بگیرید.</p></div>
+    <div class="contact-grid">
+      <div class="contact-card"><h3>اطلاعات تماس</h3>
+        <div class="info"><div class="info-icon">☎️</div><div><b>شماره تماس</b><a href="tel:02165224690"><span dir="ltr">021-65224690</span></a></div></div>
+        <div class="info"><div class="info-icon">📍</div><div><b>آدرس</b><span>شهریار، خیابان ولیعصر، کوچه صداقت‌پیشه</span></div></div>
+        <div class="info"><div class="info-icon">🕘</div><div><b>ساعات کاری</b><span>برای اطلاع از ساعت فعالیت تماس بگیرید.</span></div></div>
+      </div>
+      <div class="contact-card"><div class="map-placeholder"><div><strong>کافی‌نت عاج | شهریار</strong><p>خیابان ولیعصر، کوچه صداقت‌پیشه</p><a class="btn btn-primary" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=شهریار+خیابان+ولیعصر+کوچه+صداقت+پیشه">مشاهده مسیر روی نقشه</a></div></div></div>
+    </div>
+  </div></section>
+</main>
+<footer><div class="wrap">© تمامی حقوق برای <b>کافی‌نت عاج</b> محفوظ است.</div></footer>
+</body></html>
